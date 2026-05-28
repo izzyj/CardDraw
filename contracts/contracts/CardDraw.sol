@@ -9,7 +9,11 @@ contract CardDraw {
     uint256 public totalDrawsAll;
 
     constructor() {
-        string[4] memory suits = ["♠","♥","♦","♣"];
+        string[4] memory suits;
+        suits[0] = unicode"♠";
+        suits[1] = unicode"♥";
+        suits[2] = unicode"♦";
+        suits[3] = unicode"♣";
         string[13] memory ranks = ["A","2","3","4","5","6","7","8","9","10","J","Q","K"];
         for (uint8 s = 0; s < 4; s++) {
             for (uint8 r = 0; r < 13; r++) {
